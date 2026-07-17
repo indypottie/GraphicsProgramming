@@ -115,18 +115,6 @@ Implementing these systems manually gave me a much stronger understanding of how
 
 ---
 
-## Screenshots
-
-### Ray Tracer
-
-> *(Add screenshots here)*
-
-### Dual Rasterizer
-
-> *(Add screenshots here)*
-
----
-
 ## Author
 
 **Indy Pottie**
