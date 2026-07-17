@@ -1,278 +1,138 @@
-# \# Graphics Programming
+# Graphics Programming
 
-# 
+A collection of graphics programming projects developed as part of my Graphics Programming coursework. This repository contains two standalone rendering applications built from scratch in C++:
 
-# A collection of graphics programming projects developed as part of my Graphics Programming coursework. This repository contains two standalone rendering applications built from scratch in C++:
+- **Software Ray Tracer**
+- **DirectX 11 Dual Rasterizer**
 
-# 
+The goal of these projects was to gain a deep understanding of modern rendering techniques by implementing the graphics pipeline manually rather than relying on existing game engines.
 
-# \- \*\*Software Ray Tracer\*\*
+---
 
-# \- \*\*DirectX 11 Dual Rasterizer\*\*
+## Projects
 
-# 
+### Software Ray Tracer
 
-# The goal of these projects was to gain a deep understanding of modern rendering techniques by implementing the graphics pipeline manually rather than relying on existing game engines.
+A CPU-based ray tracer capable of rendering simple 3D scenes using physically inspired lighting.
 
-# 
+#### Features
 
-# ---
+- Ray generation
+- Ray-sphere intersection
+- Triangle mesh intersection
+- OBJ model loading
+- Lambert diffuse shading
+- Phong specular highlights
+- Shadows
+- Multiple lighting modes
+- Camera movement
+- SDL2 window output
 
-# 
+---
 
-# \## Projects
+### DirectX 11 Dual Rasterizer
 
-# 
+A real-time renderer built using DirectX 11 that implements a custom rasterization pipeline.
 
-# \### Software Ray Tracer
+#### Features
 
-# 
+- Hardware rasterization using DirectX 11
+- OBJ model loading
+- Diffuse textures
+- Normal mapping
+- Specular mapping
+- Gloss mapping
+- Multiple shading modes
+- FireFX shader
+- Backface culling
+- Rotation controls
+- Interactive camera
 
-# A CPU-based ray tracer capable of rendering simple 3D scenes using physically inspired lighting.
+---
 
-# 
+## Technologies
 
-# \#### Features
+- C++
+- DirectX 11
+- SDL2
+- SDL2_image
+- CMake
 
-# 
+---
 
-# \- Ray generation
+## Repository Structure
 
-# \- Ray-sphere intersection
+```
+GraphicsProgramming
+│
+├── dual-rasterizer/
+│   └── Source code for the DirectX renderer
+│
+├── ray-tracer/
+│   └── Source code for the CPU ray tracer
+│
+└── builds/
+    ├── Dual-rasterizer/
+    │   ├── GP1_DirectX.exe
+    │   └── resources/
+    │
+    └── Ray-tracer/
+        ├── GP1_Raytracer.exe
+        └── resources/
+```
 
-# \- Triangle mesh intersection
+---
 
-# \- OBJ model loading
+## Running the Projects
 
-# \- Lambert diffuse shading
+Prebuilt executables can be found in:
 
-# \- Phong specular highlights
+```
+builds/
+```
 
-# \- Shadows
+Each executable requires its accompanying `resources` folder to remain in the same directory.
 
-# \- Multiple lighting modes
+Alternatively, both projects can be built using CMake.
 
-# \- Camera movement
+---
 
-# \- SDL2 window output
+## What I Learned
 
-# 
+Throughout this project I gained hands-on experience with:
 
-# ---
+- Building rendering pipelines from scratch
+- GPU vs CPU rendering techniques
+- Linear algebra for graphics
+- Camera transformations
+- Lighting and shading models
+- Texture sampling
+- Normal mapping
+- Performance optimization
+- Graphics debugging
 
-# 
+Implementing these systems manually gave me a much stronger understanding of how modern game engines and graphics APIs work under the hood.
 
-# \### DirectX 11 Dual Rasterizer
+---
 
-# 
+## Screenshots
 
-# A real-time renderer built using DirectX 11 that implements a custom rasterization pipeline.
+### Ray Tracer
 
-# 
+> *(Add screenshots here)*
 
-# \#### Features
+### Dual Rasterizer
 
-# 
+> *(Add screenshots here)*
 
-# \- Hardware rasterization using DirectX 11
+---
 
-# \- OBJ model loading
+## Author
 
-# \- Diffuse textures
+**Indy Pottie**
 
-# \- Normal mapping
+Game AI & Systems Programmer
 
-# \- Specular mapping
+Portfolio: https://indypottie.github.io
 
-# \- Gloss mapping
-
-# \- Multiple shading modes
-
-# \- FireFX shader
-
-# \- Backface culling
-
-# \- Rotation controls
-
-# \- Interactive camera
-
-# 
-
-# ---
-
-# 
-
-# \## Technologies
-
-# 
-
-# \- C++
-
-# \- DirectX 11
-
-# \- SDL2
-
-# \- SDL2\_image
-
-# \- CMake
-
-# 
-
-# ---
-
-# 
-
-# \## Repository Structure
-
-# 
-
-# ```
-
-# GraphicsProgramming
-
-# │
-
-# ├── dual-rasterizer/
-
-# │   └── Source code for the DirectX renderer
-
-# │
-
-# ├── ray-tracer/
-
-# │   └── Source code for the CPU ray tracer
-
-# │
-
-# └── builds/
-
-# &nbsp;   ├── Dual-rasterizer/
-
-# &nbsp;   │   ├── GP1\_DirectX.exe
-
-# &nbsp;   │   └── resources/
-
-# &nbsp;   │
-
-# &nbsp;   └── Ray-tracer/
-
-# &nbsp;       ├── GP1\_Raytracer.exe
-
-# &nbsp;       └── resources/
-
-# ```
-
-# 
-
-# ---
-
-# 
-
-# \## Running the Projects
-
-# 
-
-# Prebuilt executables can be found in:
-
-# 
-
-# ```
-
-# builds/
-
-# ```
-
-# 
-
-# Each executable requires its accompanying `resources` folder to remain in the same directory.
-
-# 
-
-# Alternatively, both projects can be built using CMake.
-
-# 
-
-# ---
-
-# 
-
-# \## What I Learned
-
-# 
-
-# Throughout this project I gained hands-on experience with:
-
-# 
-
-# \- Building rendering pipelines from scratch
-
-# \- GPU vs CPU rendering techniques
-
-# \- Linear algebra for graphics
-
-# \- Camera transformations
-
-# \- Lighting and shading models
-
-# \- Texture sampling
-
-# \- Normal mapping
-
-# \- Performance optimization
-
-# \- Graphics debugging
-
-# 
-
-# Implementing these systems manually gave me a much stronger understanding of how modern game engines and graphics APIs work under the hood.
-
-# 
-
-# ---
-
-# 
-
-# \## Screenshots
-
-# 
-
-# \### Ray Tracer
-
-# 
-
-# > \*(Add screenshots here)\*
-
-# 
-
-# \### Dual Rasterizer
-
-# 
-
-# > \*(Add screenshots here)\*
-
-# 
-
-# ---
-
-# 
-
-# \## Author
-
-# 
-
-# \*\*Indy Pottie\*\*
-
-# 
-
-# Game AI \& Systems Programmer
-
-# 
-
-# Portfolio: https://indypottie.github.io
-
-# 
-
-# LinkedIn: https://linkedin.com/in/indypottie
-
-
-
+LinkedIn: https://linkedin.com/in/indypottie
